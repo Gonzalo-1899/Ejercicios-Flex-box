@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.caja,
+.item,
+aside,
+main,
+header,
+footer,
+.msg,
+.tarjeta,
+nav {
+    border: 1px solid #000;
+    padding: 10px;
+}
+
+.contenedor {
+    border: 1px dashed #999;
+    padding: 10px;
+}
+
+.chat {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.msg {
+    max-width: 70%;
+}
+
+.ajeno {
+    align-self: flex-start;
+}
+
+.propio {
+    align-self: flex-end;
+}
